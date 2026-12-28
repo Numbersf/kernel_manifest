@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://git.codelinaro.org/clo/la" name="clo-la"/>
+  <remote fetch="https://github.com/OnePlusOSS" name="origin"/>
+  <default remote="clo-la" revision="dummy_revision" sync-c="true" sync-tags="false"/>
+  <project remote="origin" name="android_kernel_common_oneplus_sm8975" path="kernel_platform/common" revision="oneplus/sm8975_c_17.0_oneplus_16">
+    <linkfile dest="kernel_platform/.source_date_epoch_dir" src="."/>
+  </project>
+  <project remote="origin" name="android_kernel_oneplus_sm8975" path="kernel_platform/soc-repo" revision="oneplus/sm8975_c_17.0_oneplus_16">
+    <linkfile dest="kernel_platform/WORKSPACE" src="bazel.WORKSPACE"/>
+    <linkfile dest="kernel_platform/build_with_bazel.py" src="build_with_bazel.py"/>
+    <linkfile dest="kernel_platform/device.bazelrc" src="device.bazelrc"/>
+    <linkfile dest="kernel_platform/build/qcom_build_extensions" src="qcom_build_extensions"/>
+  </project>
+  <project remote="origin" name="android_kernel_modules_and_devicetree_oneplus_sm8975" path="./" revision="oneplus/sm8975_c_17.0_oneplus_16"/>
+  <project remote="clo-la" name="kernel_platform/prebuilts/clang-tools" path="kernel_platform/prebuilts/clang-tools" revision="6a946a141f931bc4756c5d613fcf9d7165faf6be" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel">
+    <linkfile dest="kernel_platform/build/prebuilts/clang-tools" src="."/>
+  </project>
+  <project remote="clo-la" name="kernel_platform/prebuilts/rust-toolchain/linux-x86" path="kernel_platform/prebuilts/rust-toolchain/linux-x86" revision="e91edc5d3b397ce6b6295d201b79138ad64a3741" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel/common-modules/trusty" path="kernel_platform/common-modules/trusty" revision="43c4b8568cf0176d39a468669dcc6f02750d249b" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel/prebuilts/build-tools" path="kernel_platform/prebuilts/kernel-build-tools" revision="b74589295e106f7f0ffe70c893ad046d3fd1979e" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel">
+    <linkfile dest="kernel_platform/build/prebuilts/kernel-build-tools" src="."/>
+  </project>
+  <project remote="clo-la" name="kernel_platform/external/avb" path="kernel_platform/external/avb" revision="c0b2e8ff1c0bf6e5ac7f074adecf4fd95063053d" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazel-contrib-bazel_features" path="kernel_platform/external/bazel-contrib-bazel_features" revision="1c17569507b6a43360fa1abcef854ef97e191b2d" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazel-contrib-rules_devicetree" path="kernel_platform/external/bazel-contrib-rules_devicetree" revision="be4cea439a83c3cbb401834f40b1b620a8bd90c2" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazel-contrib-supply-chain" path="kernel_platform/external/bazel-contrib-supply-chain" revision="f9860e496c3bd3f09f8b5610e416208f061f158f" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazel-skylib" path="kernel_platform/external/bazel-skylib" revision="2b6de373e3ce18e1050fa78ce8f9c324f5abc043" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-bazel-central-registry" path="kernel_platform/external/bazelbuild-bazel-central-registry" revision="87fa73d9095362ee911d920ba1ba9cda84179947" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-platforms" path="kernel_platform/external/bazelbuild-platforms" revision="44f4ffe212a0bef99085606b3cb3c2d3e0d87045" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_cc" path="kernel_platform/external/bazelbuild-rules_cc" revision="71d82c4eea43b2b723265f71f5229c1c87de935e" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_license" path="kernel_platform/external/bazelbuild-rules_license" revision="0228c33a935068ca13ebe3444a36aaabe331f082" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_pkg" path="kernel_platform/external/bazelbuild-rules_pkg" revision="5db6d008660bf1fc8c5047d6508b8498cf29e82f" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_python" path="kernel_platform/external/bazelbuild-rules_python" revision="a7c7b33261218fb7eb921526496af81ded843b75" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_rust" path="kernel_platform/external/bazelbuild-rules_rust" revision="803754deae42677b16e45498cb03f6536cee4b6e" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/bazelbuild-rules_shell" path="kernel_platform/external/bazelbuild-rules_shell" revision="724578cf57c1c637fa874d378f8a443e24659bef" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/dtc" path="kernel_platform/external/qcom-dtc" revision="237be37591667aa912130a7930c06313e997bbc7" upstream="refs/heads/kernel.build.lnx.4.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/lz4" path="kernel_platform/external/lz4" revision="d7cdd5c1e4a640f9b1011150e82c67ca11c274fa" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/pigz" path="kernel_platform/external/pigz" revision="9bc9fa17d499ddde88b77820f6d063e16c0cdd42" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/python/absl-py" path="kernel_platform/external/python/absl-py" revision="47e963c07e6e334adee373fe36f426447db1ff0b" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/toybox" path="kernel_platform/external/toybox" revision="e7035447c3862b5254e1ac2fe25422847d23b9b8" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/zlib" path="kernel_platform/external/zlib" revision="a6dd31b13e7382196227ff0c048076336c17dd30" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/zopfli" path="kernel_platform/external/zopfli" revision="d8066f15e346a08c7b50aff7199a72d53d5941e2" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/zstd" path="kernel_platform/external/zstd" revision="3dbaa998c9bfbe573efb0a603177d7ab7921f104" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/prebuilts/build-tools" path="kernel_platform/prebuilts/build-tools" revision="e21942745f61afcc2965bd7230add5a1491e5e2c" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel">
+    <linkfile dest="kernel_platform/build/prebuilts/build-tools" src="."/>
+  </project>
+  <project remote="clo-la" name="kernel_platform/prebuilts/jdk/jdk11" path="kernel_platform/prebuilts/jdk/jdk11" revision="b43dc974b874d58e939c51c774276d3ed173e4e1" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/system/libufdt" path="kernel_platform/external/libufdt" revision="808978c3d6df2115b6016ac49e3c1c1e8ea793cd" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernelplatform/prebuilts-master/clang/host/linux-x86" path="kernel_platform/prebuilts/clang/host/linux-x86" revision="237f60e6b6d35f53e747a3a9ff85879b47cb084f" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernelplatform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" path="kernel_platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" revision="153c694f69b9bf31891e43749e6647a656b980a9" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel">
+    <linkfile dest="kernel_platform/build/build-tools/sysroot" src="sysroot"/>
+  </project>
+  <project remote="clo-la" name="kernel_platform/external/kmod" path="kernel_platform/external/kmod" revision="986cec20d0db562d62abf3abf4901ffc0f53f0d1" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="toolchain/prebuilts/ndk/r27" path="kernel_platform/prebuilts/ndk-r27" revision="08ed454f2abe60d697408459725f72e0a9434d1a" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/argp-standalone" path="kernel_platform/external/argp-standalone" revision="29ae3b2a652d911463989a0274581553ae210bec" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/dwarves" path="kernel_platform/external/dwarves" revision="5c977a35c0d4eebf69658193670b409bd37b74b1" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+  <project remote="clo-la" name="kernel_platform/external/obstack" path="kernel_platform/external/obstack" revision="1499b4aa5bf59d22a8596a1f1bdd0a343e61901b" upstream="refs/heads/ks-kernel.lnx.6.0.r2-rel"/>
+</manifest>
