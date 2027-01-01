@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://github.com/OnePlusOSS" name="origin"/>
+  <remote fetch="https://android.googlesource.com" name="aosp"/>
+  <default revision="main-kernel-2026" remote="aosp"/>
+  <superproject name="kernel/superproject" remote="aosp" revision="common-android17-6.18-2026-06"/>
+  <project remote="origin" name="android_kernel_common_oneplus_sm8975" path="kernel_platform/common" revision="oneplus/sm8975_c_17.0_oneplus_16">
+    <linkfile dest="kernel_platform/.source_date_epoch_dir" src="."/>
+  </project>
+  <project remote="origin" name="android_kernel_oneplus_sm8975" path="kernel_platform/soc-repo" revision="oneplus/sm8975_c_17.0_oneplus_16">
+    <linkfile dest="kernel_platform/WORKSPACE" src="bazel.WORKSPACE"/>
+    <linkfile dest="kernel_platform/build_with_bazel.py" src="build_with_bazel.py"/>
+    <linkfile dest="kernel_platform/device.bazelrc" src="device.bazelrc"/>
+    <linkfile dest="kernel_platform/build/qcom_build_extensions" src="qcom_build_extensions"/>
+  </project>
+  <project remote="origin" name="android_kernel_modules_and_devicetree_oneplus_sm8975" path="./" revision="oneplus/sm8975_c_17.0_oneplus_16"/>
+  <project remote="aosp" name="kernel/prebuilts/build-tools" path="kernel_platform/prebuilts/kernel-build-tools" groups="ddk">
+    <linkfile dest="kernel_platform/build/prebuilts/kernel-build-tools" src="."/>
+  </project>
+  <project remote="aosp" name="platform/prebuilts/clang/host/linux-x86" path="kernel_platform/prebuilts/clang/host/linux-x86" groups="ddk"/>
+  <project remote="aosp" name="platform/prebuilts/rust-toolchain/linux-x86" path="kernel_platform/prebuilts/rust/linux-x86" groups="ddk"/>
+</manifest>
